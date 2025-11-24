@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Mouse Logitech",
+        "quantity": 10,
+        "description": "Wireless mouse, model M185"
+    },
+    {
+        "id": 2,
+        "name": "Tastatura Mechanicală",
+        "quantity": 5,
+        "description": "Switch-uri tactile, iluminare RGB"
+    },
+    {
+        "id": 3,
+        "name": "Monitor 24\"",
+        "quantity": 3,
+        "description": "IPS, 1080p"
+    },
+    {
+        "id": 4,
+        "name": "Cablu HDMI",
+        "quantity": 20,
+        "description": "1.5m, versiune 2.0"
+    }
+]
